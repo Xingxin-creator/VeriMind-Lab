@@ -1,0 +1,11 @@
+$ iverilog -o simv counter_tb.v counter.v
+$ vvp simv
+
+Simulation Time: 0 to 170 ns
+
+Check reset behavior: PASS
+Check enable counting: PASS
+Check hold when en = 0: WARNING - source code lacks explicit hold branch
+Check assignment style: WARNING - blocking assignment used in sequential logic
+
+Simulation finished.
